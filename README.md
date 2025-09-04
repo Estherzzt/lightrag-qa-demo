@@ -62,6 +62,19 @@ export OPENAI_API_KEY=your_key_here
 export OPENAI_MODEL=gpt-4     # default: gpt-4o-mini
 
 # Ollama Setup (Optional)
+# 1. Install Ollama
+brew install ollama    # macOS
+# curl https://ollama.ai/install.sh | sh   # Linux
+
+# 2. Pull and Run Model (choose one)
+ollama pull qwen:0.5b    # lightweight Chinese model
+ollama pull llama2       # lightweight English model
+ollama pull mistral      # another option
+
+# 3. Start Ollama Service (keep running)
+ollama serve
+
+# 4. Configure Environment (new terminal)
 export OLLAMA_MODEL=qwen:0.5b    # default: qwen2.5:0.5b
 export OLLAMA_BASE_URL=http://localhost:11434
 ```
