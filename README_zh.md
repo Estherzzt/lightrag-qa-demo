@@ -88,7 +88,7 @@ python scripts/rag_eval.py --topk 3
 python scripts/local_baseline.py --model distiluse-base-multilingual-cased-v2
 ```
 
----ß
+---
 
 ## 👩‍💻 作者
 - GitHub: [Estherzzt](https://github.com/Estherzzt)  
